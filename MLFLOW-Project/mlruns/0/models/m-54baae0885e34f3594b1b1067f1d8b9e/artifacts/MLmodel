@@ -1,0 +1,24 @@
+artifact_path: file:///D:/Ashish Mavani/Study/BTECH/BTECH 4th Semester/Workshops/MLOPS/MLFLOW
+  Project/mlruns/0/models/m-54baae0885e34f3594b1b1067f1d8b9e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.0
+model_id: m-54baae0885e34f3594b1b1067f1d8b9e
+model_size_bytes: 825
+model_uuid: m-54baae0885e34f3594b1b1067f1d8b9e
+prompts: null
+run_id: 0c8c35283e704e8b9bb8415a724ad7e0
+utc_time_created: '2026-02-24 05:24:07.000557'
